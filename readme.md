@@ -118,7 +118,7 @@ venv\Scripts\activate
 On Linux/macOS:
 
 ```bash
-source venv/bin/activate
+source env/bin/activate
 ```
 
 ### 3. Install dependencies
