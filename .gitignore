@@ -1,2 +1,5 @@
 env/
 .env
+*.pyc
+faiss_index/
+__pycache__/

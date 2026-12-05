@@ -28,7 +28,7 @@ class YoutubeLoader:
         if not video_id:
             raise ValueError("Invalid YouTube URL")
 
-        transcript = self.ytt_api.fetch(video_id)
+        transcript = self.ytt_api.fetch(video_id, languages=["hi", "en"])
 
         text = " ".join(
             snippet.text for snippet in transcript
